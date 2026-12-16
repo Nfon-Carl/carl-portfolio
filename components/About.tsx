@@ -1,9 +1,9 @@
 import LaptopIcon from "./LaptopIcon";
 
 const stats = [
-  { value: "5+", label: "Years Experience" },
-  { value: "60+", label: "Projects Delivered" },
-  { value: "40+", label: "Happy Clients" },
+  { value: "3+", label: "Years Experience" },
+  { value: "25+", label: "Projects Delivered" },
+  { value: "20+", label: "Happy Clients" },
 ];
 
 export default function About() {
