@@ -3,24 +3,24 @@ import LaptopIcon from "./LaptopIcon";
 const testimonials = [
   {
     quote:
-      "Carl rebuilt our site in Next.js and added an AI assistant that now handles 70% of support tickets. The impact was immediate.",
-    name: "Amara Jones",
-    role: "Founder, Retail SaaS",
-    avatar: "https://placehold.co/96x96/e8e4da/74736d?text=AJ",
+      "Carl did a great job bringing our website idea to life. He understood what we wanted, communicated throughout the process, and delivered a clean, professional website. The experience was smooth from start to finish.",
+    name: "Takwi Megan",
+    role: "Business Owner, Cleaning Services",
+    avatar: "",
   },
   {
     quote:
-      "The automation workflows he set up saved our team dozens of hours every week. Clear communication, on-time delivery.",
-    name: "David Okon",
-    role: "Operations Lead, Logistics Co.",
-    avatar: "https://placehold.co/96x96/ddd8ca/74736d?text=DO",
+      "Working with Carl was a good experience. He took his time to understand the project, provided useful suggestions, and delivered as expected. If you're looking for someone to help with your website or digital solutions, I'd recommend reaching out to him.",
+    name: "Fomenky Chercy",
+    role: "Manger, Royal Legacy hotel",
+    avatar: "",
   },
   {
     quote:
-      "Fast, thoughtful, and technically excellent. Our new dashboard is the best tool in our stack — the team uses it daily.",
-    name: "Lena Fischer",
+      "Carl helped us simplify some of our business processes through automation. Tasks that previously required a lot of manual effort are now much easier to manage. I appreciate his approach to understanding the problem before suggesting a solution.",
+    name: "Asong David",
     role: "Product Manager, Fintech",
-    avatar: "https://placehold.co/96x96/c9c2b0/74736d?text=LF",
+    avatar: "",
   },
 ];
 
